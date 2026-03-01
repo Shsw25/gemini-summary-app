@@ -5,21 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gemini Summarizer</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <h1>Text Summarizer</h1>
-        <p>Paste your text below and let AI summarize it for you.</p>
+    <div class="window-container">
+        <div class="title-bar">
+            <div class="traffic-lights">
+                <span class="dot close"></span>
+                <span class="dot minimize"></span>
+                <span class="dot maximize"></span>
+            </div>
+            <div class="title-text">Gemini Summarizer</div>
+        </div>
         
-        <textarea id="inputText" placeholder="Enter your text here..."></textarea>
-        
-        <button id="summarizeBtn">Summarize Text</button>
-        
-        <div id="loading" class="hidden">Generating summary...</div>
-        
-        <div id="resultContainer" class="hidden">
-            <h3>Summary:</h3>
-            <p id="outputText"></p>
+        <div class="content">
+            <h1>Text Summarizer</h1>
+            <p class="subtitle">Paste your text below and let AI condense it for you.</p>
+
+            <div class="input-group">
+                <textarea id="inputText" placeholder="Enter the text you want to summarize..."></textarea>
+            </div>
+
+            <button id="summarizeBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                Generate Summary
+            </button>
+
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <span>Processing with Gemini...</span>
+            </div>
+
+            <div id="resultContainer" class="hidden">
+                <div class="result-header">
+                    <h3>Summary</h3>
+                    <button class="copy-btn" id="copyBtn" title="Copy to clipboard">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    </button>
+                </div>
+                <p id="outputText"></p>
+            </div>
         </div>
     </div>
 
