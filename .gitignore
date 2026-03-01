@@ -1,1 +1,27 @@
+# Dependencies
+node_modules/
+dist/
+build/
+
+# Environment Variables (CRITICAL)
+.env
+.env.local
+.env.production
+
+# Vercel deployment metadata
 .vercel
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# Optional: Editor settings
+.vscode/
+.idea/

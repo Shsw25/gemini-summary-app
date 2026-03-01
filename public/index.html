@@ -1,23 +1,28 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Gemini Prompt Summarizer</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Summarizer</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="container">
+        <h1>Text Summarizer</h1>
+        <p>Paste your text below and let AI summarize it for you.</p>
+        
+        <textarea id="inputText" placeholder="Enter your text here..."></textarea>
+        
+        <button id="summarizeBtn">Summarize Text</button>
+        
+        <div id="loading" class="hidden">Generating summary...</div>
+        
+        <div id="resultContainer" class="hidden">
+            <h3>Summary:</h3>
+            <p id="outputText"></p>
+        </div>
+    </div>
 
-<h1>Gemini Prompt Summarizer</h1>
-
-<textarea id="prompt" rows="6" cols="50" placeholder="Enter text here..."></textarea>
-
-<br><br>
-
-<button onclick="summarize()">Generate Summary</button>
-
-<h3>Summary:</h3>
-<p id="result"></p>
-
-<!-- Link script -->
-<script src="script.js"></script>
-
+    <script src="script.js"></script>
 </body>
 </html>
